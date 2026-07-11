@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "mhtl-warehouse": {
+      "command": "node",
+      "args": [
+        "C:\\Users\\fookl\\OneDrive\\Desktop\\Projects\\TestClaudeMCP\\dist\\index.js"
+      ],
+      "env": {
+        "WAREHOUSE_DB_PATH": "C:\\Users\\fookl\\OneDrive\\Desktop\\Projects\\TestClaudeMCP\\data\\mock.duckdb"
+      }
+    }
+  }
+}
